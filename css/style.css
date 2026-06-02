@@ -1,0 +1,56 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color:#fffafc;
+}
+
+.navbar{
+    background-color:#f8d7e3 !important;
+}
+
+.hero{
+    height:500px;
+    background-image:url('../images/flores.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:bold;
+}
+
+.about{
+    padding:60px 20px;
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+.btn-custom{
+    background-color:#d63384;
+    color:white;
+}
+
+footer{
+    background-color:#f8d7e3;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+.hero{
+    height:500px;
+    background-image:url('../images/flores.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
